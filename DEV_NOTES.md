@@ -104,3 +104,8 @@ Personal development log — notes, findings, and ongoing work.
 - Added inline documentation for core functions
 - Bumped patch version
 - Reviewed codebase, identified areas for improvement
+
+## 2026-12-23
+- Reorganised test fixtures
+- Improved log message formatting
+- Added inline documentation for core functions
